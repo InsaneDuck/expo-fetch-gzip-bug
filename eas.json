@@ -1,0 +1,20 @@
+{
+    "cli": {
+        "version": ">= 16.12.0",
+        "appVersionSource": "remote"
+    },
+    "build": {
+        "production": {
+            "node": "25.2.1",
+            "android": {
+                "buildType": "app-bundle"
+            },
+            "autoIncrement": true,
+            "channel": "production",
+            "distribution": "store",
+            "env": {
+                "EXPO_PUBLIC_USE_RN_FETCH": "1"
+            }
+        }
+    }
+}
